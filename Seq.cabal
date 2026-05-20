@@ -1,0 +1,14 @@
+cabal-version:      3.0
+name:               seq-project
+version:            0.1.0.0
+synopsis:           A programming puzzle presented at the CS Retreat in May 2026.
+author:             Koen Claessen
+maintainer:         koen@chalmers.se
+build-type:         Simple
+
+executable seq-exe
+    main-is:          Seq.hs
+    build-depends:    base >= 4.14 && < 5,
+                      QuickCheck >= 2.14
+    hs-source-dirs:   .
+    default-language: Haskell2010
